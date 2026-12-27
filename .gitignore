@@ -2,3 +2,11 @@
 .idea
 /source/
 /target/
+
+.env
+.env.*
+!.env.example
+ExifTool/
+exiftool
+Image-ExifTool*
+__pycache__/
